@@ -284,6 +284,7 @@ Hidden from the bar = Ukryte na pasku
 Show again = Pokaż znowu
 What the pill opens = Co otwiera pigułka
 Music = Muzyka
+Show music in the pill = Pokazuj muzykę w pigułce
 Timer and focus = Minutnik i skupienie
 Remembers what you copied = Pamięta, co kopiujesz
 Calendar = Kalendarz

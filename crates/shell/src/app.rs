@@ -496,7 +496,7 @@ impl App {
         if let Some(left) = running {
             let ms = left.subsec_millis() as u64 + 2;
             self.after(Tick::Second, if ms > 990 || left.is_zero() { 1 } else { ms });
-        } else if home && playing {
+        } else if home && playing && self.st.cfg.home.media {
             self.after(Tick::Second, 1000);
         }
         // When does what the pill shows run out?
